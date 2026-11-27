@@ -1,0 +1,8 @@
+remote: error: Trace: 39df840fbda24c6e327c62d275344a47b048e9dd03035a873f3120abe1bd4da0        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node is 105.16 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+remote: pre-receive hook declined
+To https://github.com/kyleee-dot/TaskTracker.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/kyleee-dot/TaskTracker.git'
